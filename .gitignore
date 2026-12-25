@@ -1,0 +1,6 @@
+*.workspace
+*.asv
+*.autosave
+slprj/
+*_ert_rtw/
+*.slxc
