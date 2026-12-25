@@ -60,6 +60,13 @@ The project is implemented across multiple components:
 
 ---
 
+## 🎥 Hardware Demo
+
+- Short video of the prototype running, the Simulink model and the live scope display  
+- Watch it on [Google Drive](https://drive.google.com/drive/folders/1fBX15GvNJsw7i-3G1hzI8N230jMeKlb5) or in the repository: [`Part2/Hardware_Video.mp4`](Part2/Hardware_Video.mp4)  
+
+---
+
 ## 📁 Repository Structure
 
 | Path | Content |
@@ -68,7 +75,7 @@ The project is implemented across multiple components:
 | `Part1/` | PCM simulator functions |
 | `Image_Transmission/` | Image link functions and test images |
 | `Denoiser/` | Training code and trained network |
-| `Part2/` | Simulink model, Arduino sketch and Proteus schematic |
+| `Part2/` | Simulink model, Arduino sketch, Proteus schematic and demo video |
 | `Project Proposal.pdf` | Project proposal |
 | `Project Documentation.pdf` | Course project handout |
 | `Project Report.pdf` | Full project report |
